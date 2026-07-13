@@ -3,6 +3,12 @@ locals {
     gitlab = {
       name = "gitlab"
       net = "foo"
+      cpu = 2
+      memory = "16G"
+      disks = {
+        "/" = "50G"
+        "/gitlab_data" = "500G"
+      }
       ip = "10.10.101.101"
     }
     gitlab-runner = {
