@@ -1,5 +1,5 @@
 locals {
-  networks = {
+  net_bar = {
     bar = "10.10.102.0/24"
   }
 }

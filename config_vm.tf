@@ -19,7 +19,7 @@ locals {
     grafna = {
       name = "grafana"
       net = "bar"
-      ip = ""10.10.201.101"
+      ip = "10.10.201.101"
     }
   }
 }
