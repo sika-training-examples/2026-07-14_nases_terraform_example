@@ -7,6 +7,7 @@ locals {
     }
     gitlab-runner = {
       name = "gitlab"
+      cpu = 8
       net = "foo"
       ip = "10.10.101.111"
     }
