@@ -1,0 +1,9 @@
+image: ghcr.io/sikalabs/ci
+
+stages:
+  - validate
+
+validate:
+  stage: validate
+  script:
+    - terraform validate
