@@ -19,6 +19,8 @@ locals {
     grafana = {
       name = "grafana"
       net = "bar"
+      cpu = 4
+      mem = "8G"
       ip = "10.10.201.101"
     }
   }
