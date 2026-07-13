@@ -10,5 +10,10 @@ locals {
       net = "foo"
       ip = "10.10.101.111"
     }
+    prometheus = {
+      name = "prometheus"
+      net = "bar"
+      ip = "10.10.201.101"
+    }
   }
 }
