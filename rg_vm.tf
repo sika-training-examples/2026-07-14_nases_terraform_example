@@ -1,5 +1,5 @@
 resource "azurerm_resource_group" "vm" {
-  name     = "nases"
+  name     = "nases-vm"
   location = "germanywestcentral"
 
   tags = {
