@@ -3,7 +3,7 @@ resource "azurerm_resource_group" "vm" {
   location = "germanywestcentral"
 
   tags = {
-    team         = "vm"
-    team_contact = "vm@nases.sikademo.com"
+    team         = "devs"
+    team_contact = "devs@nases.sikademo.com"
   }
 }

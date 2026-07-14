@@ -3,7 +3,7 @@ resource "azurerm_resource_group" "aks" {
   location = "germanywestcentral"
 
   tags = {
-    team         = "kubernetes"
-    team_contact = "kubernetes@nases.sikademo.com"
+    team         = "devs"
+    team_contact = "devs@nases.sikademo.com"
   }
 }
