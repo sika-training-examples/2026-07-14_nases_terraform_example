@@ -18,6 +18,7 @@ stages:
 
 validate:
   stage: validate
+  interruptible: true
   script:
     - gitlab-terraform init
     - gitlab-terraform validate
