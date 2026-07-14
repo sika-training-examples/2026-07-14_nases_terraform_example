@@ -4,7 +4,7 @@ locals {
       name          = "foo"
       address_space = "10.33.0.0/16"
       subnets = {
-        default = "10.33.0/24"
+        default = "10.33.0.0/24"
       }
     },
     {
