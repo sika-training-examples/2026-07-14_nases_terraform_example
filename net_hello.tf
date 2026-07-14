@@ -4,10 +4,7 @@ resource "azurerm_virtual_network" "hello" {
   location            = azurerm_resource_group.rg.location
   resource_group_name = azurerm_resource_group.rg.name
 
-  tags = {
-    team         = "network"
-    team_contact = "network@nases.sikademo.com"
-  }
+  tags = local.team_tags.net
 }
 
 resource "azurerm_subnet" "hello-mgmt" {
