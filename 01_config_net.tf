@@ -15,5 +15,14 @@ locals {
         public  = "10.44.100.0/24"
       }
     },
+    {
+      name          = "baz"
+      address_space = "10.55.0.0/16"
+      subnets = {
+        default = "10.55.0.0/24"
+        private = "10.55.1.0/24"
+        public  = "10.55.100.0/24"
+      }
+    },
   ]
 }
