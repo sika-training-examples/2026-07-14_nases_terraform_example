@@ -1,10 +1,17 @@
 resource "azurerm_virtual_network" "example" {
+  lifecycle {
+    ignore_changes = [
+      tags["created_date"],
+      tags["created_time"],
+    ]
+  }
+
   name                = "example"
   address_space       = ["10.10.0.0/16"]
   location            = azurerm_resource_group.rg.location
   resource_group_name = azurerm_resource_group.rg.name
 
-  tags = local.team_tags.net
+  tags = local.tags.net
 }
 
 resource "azurerm_subnet" "example-mgmt" {
