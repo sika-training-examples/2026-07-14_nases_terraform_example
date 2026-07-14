@@ -15,9 +15,9 @@ resource "azurerm_virtual_network" "hello_jm" {
 }
 
 resource "azurerm_subnet" "hello-mgmt_jm" {
-  name                 = "${azurerm_virtual_network.hello.name}-mgmt"
+  name                 = "${azurerm_virtual_network.hello_jm.name}-mgmt"
   resource_group_name  = azurerm_resource_group.rg.name
-  virtual_network_name = azurerm_virtual_network.hello.name
+  virtual_network_name = azurerm_virtual_network.hello_jm.name
   address_prefixes     = ["10.100.0.0/24"]
 }
 
