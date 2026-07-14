@@ -1,6 +1,6 @@
 resource "azurerm_resource_group" "aks" {
   name     = "nases-aks"
-  location = "germanywestcentral"
+  location = local.location
 
   tags = {
     team         = "devs"
