@@ -1,7 +1,0 @@
-```
-terraform init
-```
-
-```
-terraform apply
-```
